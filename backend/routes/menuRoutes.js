@@ -11,6 +11,7 @@ router.get("/", async (req, res) => {
      console.log("MENU API REQUEST RECEIVED");
   try {
     const menuItems = await MenuItem.find();
+     console.log("MENU ITEMS:", menuItems);
     res.status(200).json(menuItems);
   } catch (error) {
     console.error("Error fetching menu items:", error.message);
