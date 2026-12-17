@@ -8,6 +8,7 @@ const router = express.Router();
 
 // PUBLIC: Retrieve all menu items
 router.get("/", async (req, res) => {
+     console.log("MENU API REQUEST RECEIVED");
   try {
     const menuItems = await MenuItem.find();
     res.status(200).json(menuItems);
