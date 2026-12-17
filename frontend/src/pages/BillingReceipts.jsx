@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-const ORDERS_API_URL = "http://localhost:5000/api/orders";
+const ORDERS_API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/orders";
 
 function formatCurrency(amount) {
   return `₹${Number(amount || 0).toFixed(2)}`;
