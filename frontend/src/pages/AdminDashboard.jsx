@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-const API_URL = "http://localhost:5000/api/menu";
-const ORDERS_API_URL = "http://localhost:5000/api/orders";
+const API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/menu";
+const ORDERS_API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/orders";
 
 const emptyForm = {
   name: "",
