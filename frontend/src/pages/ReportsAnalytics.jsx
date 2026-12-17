@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
-const API_URL = "http://localhost:5000/api/reports";
+const API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/reports";
 
 const formatCurrency = (value) =>
   new Intl.NumberFormat("en-IN", {
