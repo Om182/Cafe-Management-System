@@ -1,8 +1,9 @@
 
 import { useEffect, useMemo, useState } from "react";
+import { apiUrl } from "../config/api";
 
-const API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/menu";
-const ORDERS_API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/orders";
+const API_URL = apiUrl("/api/menu");
+const ORDERS_API_URL = apiUrl("/api/orders");
 
 const categories = [
   "All",

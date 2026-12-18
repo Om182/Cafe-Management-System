@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { apiUrl } from "../config/api";
 
 export default function AdminLogin() {
   const [username, setUsername] = useState("");
@@ -16,7 +17,7 @@ export default function AdminLogin() {
 
     try {
       const response = await fetch(
-       "https://cafe-management-system-1-5s4v.onrender.com/api/admin/login",
+        apiUrl("/api/admin/login"),
         {
           method: "POST",
           headers: {

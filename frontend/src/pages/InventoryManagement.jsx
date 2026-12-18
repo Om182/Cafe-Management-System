@@ -1,8 +1,9 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { apiUrl } from "../config/api";
 
-const API_URL = "https://cafe-management-system-1-5s4v.onrender.com/api/inventory";
+const API_URL = apiUrl("/api/inventory");
 const categories = [
   "Coffee & Tea",
   "Dairy",
